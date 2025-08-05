@@ -1,0 +1,21 @@
+
+# Bitlink Id
+
+## Structure
+
+`BitlinkId`
+
+## Fields
+
+| Name | Type | Tags | Description | Getter | Setter |
+|  --- | --- | --- | --- | --- | --- |
+| `Value` | `String` | Required | - | String getValue() | setValue(String value) |
+
+## Example (as JSON)
+
+```json
+{
+  "value": "<Error: Too many levels of nesting to fake this schema>"
+}
+```
+
